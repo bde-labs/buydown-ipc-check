@@ -1,0 +1,32 @@
+{
+  "agency": "va",
+  "occupancy": "principal",
+  "purpose": "purchase",
+  "amortization": "fixed",
+  "sales_price": "300000",
+  "appraised_value": "300000",
+  "loan_amount": "300000",
+  "subordinate_liens": "0",
+  "term_months": 360,
+  "note_rate": "5.000",
+  "buydown_rates": [
+    "3.000",
+    "4.000"
+  ],
+  "months_per_step": 12,
+  "payment_rounding": "cents",
+  "funded_by": "builder",
+  "other_ipc": [],
+  "borrower_closing_costs": "10000",
+  "va_base": "loan_amount",
+  "max_ltv": "100.000",
+  "stated": {
+    "escrow_deposit": "6286.32",
+    "qualifying_rate": "5.000",
+    "ipc_total": "6286.32",
+    "ipc_cap": "12000",
+    "excess_ipc": "0",
+    "adjusted_price": "300000",
+    "ltv": "100.000"
+  }
+}
