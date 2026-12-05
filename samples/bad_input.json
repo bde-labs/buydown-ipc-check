@@ -1,0 +1,30 @@
+{
+  "agency": "fannie",
+  "occupancy": "principal",
+  "purpose": "purchase",
+  "amortization": "fixed",
+  "sales_price": "400000",
+  "appraised_value": "405000",
+  "loan_amount": "380000",
+  "subordinate_liens": "0",
+  "term_months": 360,
+  "note_rate": "7.000",
+  "buydown_rates": [
+    "4.000",
+    "5.000",
+    "8.000"
+  ],
+  "months_per_step": 12,
+  "payment_rounding": "cents",
+  "funded_by": "builder",
+  "other_ipc": [
+    {
+      "kind": "closing_costs",
+      "amount": "9000"
+    }
+  ],
+  "borrower_closing_costs": "11000",
+  "va_base": null,
+  "max_ltv": "97.000",
+  "stated": null
+}

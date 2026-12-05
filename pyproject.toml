@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "buydown-ipc-check"
+version = "0.1.0"
+description = "Offline recheck of synthetic temporary rate buydowns, concession caps, and LTV."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["buydown", "mortgage", "concession", "ltv", "ipc", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+buydown-ipc-check = "buydown_ipc_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/buydown-ipc-check"
+Repository = "https://github.com/bde-labs/buydown-ipc-check"
+Issues = "https://github.com/bde-labs/buydown-ipc-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["buydown_ipc_check*"]
