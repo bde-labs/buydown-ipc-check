@@ -1,0 +1,38 @@
+{
+  "agency": "fannie",
+  "occupancy": "principal",
+  "purpose": "purchase",
+  "amortization": "fixed",
+  "sales_price": "400000",
+  "appraised_value": "400000",
+  "loan_amount": "320000",
+  "subordinate_liens": "0",
+  "term_months": 360,
+  "note_rate": "7.000",
+  "buydown_rates": [
+    "4.000",
+    "5.000",
+    "6.000"
+  ],
+  "months_per_step": 12,
+  "payment_rounding": "cents",
+  "funded_by": "builder",
+  "other_ipc": [
+    {
+      "kind": "closing_costs",
+      "amount": "4000"
+    }
+  ],
+  "borrower_closing_costs": "20000",
+  "va_base": null,
+  "max_ltv": "97.000",
+  "stated": {
+    "escrow_deposit": "14673.48",
+    "qualifying_rate": "7.000",
+    "ipc_total": "18673.48",
+    "ipc_cap": "24000",
+    "excess_ipc": "0",
+    "adjusted_price": "400000",
+    "ltv": "80.000"
+  }
+}
